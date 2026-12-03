@@ -5,11 +5,11 @@ import jajar_genjang.view
 import lingkaran.view
 import persegi.view
 import persegi_panjang.view
-import segi_enam.view
+import push.segi_enam.view
 import segi_lima.view
-import segitiga_kaki.view
+import push.segitiga_kaki.view
 import segitiga_siku.view
-import segitiga_sisi.view
+import push.segitiga_sisi.view
 import trapesium.view
 
 
@@ -53,10 +53,10 @@ def tampilkan_menu() -> None:
                 trapesium.view.tampilkan_submenu()
             case 7:
                 os.system("cls" if os.name == "nt" else "clear")
-                segitiga_kaki.view.tampilkan_submenu()
+                push.segitiga_kaki.view.tampilkan_submenu()
             case 8:
                 os.system("cls" if os.name == "nt" else "clear")
-                segitiga_sisi.view.tampilkan_submenu()
+                push.segitiga_sisi.view.tampilkan_submenu()
             case 9:
                 os.system("cls" if os.name == "nt" else "clear")
                 belah_ketupat.view.tampilkan_submenu()
@@ -65,7 +65,7 @@ def tampilkan_menu() -> None:
                 segi_lima.view.tampilkan_submenu()
             case 11:
                 os.system("cls" if os.name == "nt" else "clear")
-                segi_enam.view.tampilkan_submenu()
+                push.segi_enam.view.tampilkan_submenu()
             case 0:
                 os.system("cls" if os.name == "nt" else "clear")
                 print("Terima kasih")
